@@ -45,15 +45,13 @@ def background():
     d.line((50,73,W-50,73),fill=(42,56,77))
     d.line((50,H-63,W-50,H-63),fill=(42,56,77))
     d.text((54,43),'BEYOND THE TOKEN',font=font(15,mono=True),fill=CY,anchor='lm')
-    d.text((W-54,43),'A STUDY IN LANGUAGE',font=font(14,mono=True),fill=MUTED,anchor='rm')
     d.text((52,160),'HELLO, WORLD',font=font(16,mono=True),fill=VI)
-    d.text((47,192),cfg['name']+'.',font=font(91,True),fill=WHITE)
+    d.text((47,192),cfg['name'],font=font(91,True),fill=WHITE)
     d.rounded_rectangle((51,326,378,367),radius=20,fill=(21,42,62),outline=(45,92,112))
     d.ellipse((68,343,78,353),fill=CY)
     d.text((91,346),cfg['role'].upper(),font=font(14,mono=True),fill=CY,anchor='lm')
     d.text((52,399),'Exploring language, intelligence,',font=font(23),fill=(195,211,231))
     d.text((52,433),'and the ideas that connect them.',font=font(23),fill=(195,211,231))
-    d.text((54,H-34),'LANGUAGE  /  LEARNING  /  TRANSFORMERS',font=font(12,mono=True),fill=MUTED,anchor='lm')
     d.text((W-54,H-34),'SHAHBODSHS',font=font(12,mono=True),fill=MUTED,anchor='rm')
     return im
 
@@ -90,7 +88,7 @@ def make_frame(base, n, count):
 
 def write_readme():
     projects='\n'.join(f"- **[{x['name']}]({x['url']})** — {x['description']}" for x in cfg['projects'])
-    content=f"""![Shahbod — AI student focused on natural language processing. Animated abstract language tokens and flowing connections.](https://raw.githubusercontent.com/{cfg['username']}/{cfg['username']}/main/assets/profile.gif)
+    content=f"""![Shahbod — AI student focused on natural language processing. Animated abstract language tokens and flowing connections.](https://raw.githubusercontent.com/{cfg['username']}/{cfg['username']}/main/assets/profile.gif?v=2)
 
 I'm an **{cfg['role']}**, curious about language models, Transformers, and the ideas that bring language and machine learning together.
 

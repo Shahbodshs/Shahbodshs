@@ -1,4 +1,4 @@
-![Shahbod — AI student focused on natural language processing. Animated abstract language tokens and flowing connections.](https://raw.githubusercontent.com/Shahbodshs/Shahbodshs/main/assets/profile.gif)
+![Shahbod — AI student focused on natural language processing. Animated abstract language tokens and flowing connections.](https://raw.githubusercontent.com/Shahbodshs/Shahbodshs/main/assets/profile.gif?v=2)
 
 I'm an **AI student focused on NLP**, curious about language models, Transformers, and the ideas that bring language and machine learning together.
 
