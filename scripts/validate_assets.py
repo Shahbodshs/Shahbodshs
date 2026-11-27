@@ -22,25 +22,26 @@ assert abs(sum(x[1] for x in data['generation']['candidates'])-1)<1e-12
 before=data_path.read_text(encoding='utf-8')
 subprocess.run([sys.executable,str(ROOT/'scripts/generate_data.py')],check=True)
 assert data_path.read_text(encoding='utf-8')==before, 'Synthetic fixture generation changed'
-ET.parse(ROOT/'assets/hero.svg')
+
 readme=(ROOT/'README.md').read_text(encoding='utf-8')
 for target in re.findall(r'\]\(([^)]+)\)',readme):
     if not re.match(r'^(https?://|mailto:|#)',target):
         path=target.split('#')[0]
         assert (ROOT/path).exists(), f'Missing link: {target}'
 assert config['name'] in readme and config['email'] in readme
-generated_before={name:(ROOT/name).read_text(encoding='utf-8') for name in ['README.md','assets/hero.svg']}
+generated_before={name:(ROOT/name).read_text(encoding='utf-8') for name in ['README.md']}
 import importlib.util
 spec=importlib.util.spec_from_file_location('profile_generator',ROOT/'scripts/generate_assets.py')
 module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
-module.write_svg(); module.readme()
-assert all((ROOT/name).read_text(encoding='utf-8')==contents for name,contents in generated_before.items()), 'README or hero is out of sync with config'
-with Image.open(ROOT/'assets/attention.gif') as im:
-    assert im.n_frames>=75 and im.info.get('loop')==0
-    assert im.size==(1100,620)
+module.write_readme()
+assert all((ROOT/name).read_text(encoding='utf-8')==contents for name,contents in generated_before.items()), 'README is out of sync with config'
+with Image.open(ROOT/'assets/profile.gif') as im:
+    assert im.n_frames>=90 and im.info.get('loop')==0
+    assert im.size==(1200,600)
     duration=0
     for i in range(im.n_frames):
         im.seek(i); duration+=im.info.get('duration',0)
-    assert duration==18000, duration
+    assert duration==10000, duration
 assert (ROOT/'.github/workflows/validate.yml').exists()
-print('PASS: configuration, links, SVG, looping GIF, synthetic attention, mask, AV and deterministic data')
+print('PASS: profile configuration, links, looping GIF, static image and fixture data')
+assert (ROOT/'assets/profile-static.png').exists()

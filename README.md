@@ -1,26 +1,13 @@
-![Shahbod — AI student focused on NLP](assets/hero.svg)
+![Shahbod — AI student focused on natural language processing. Animated abstract language tokens and flowing connections.](https://raw.githubusercontent.com/Shahbodshs/Shahbodshs/main/assets/profile.gif)
 
-# Hi, I'm Shahbod.
+I'm an **AI student focused on NLP**, curious about language models, Transformers, and the ideas that bring language and machine learning together.
 
-I'm an **AI student focused on NLP**, interested in the ways language models represent context, direct attention, and generate text.
-
-### A closer look at attention
-
-[![Animated illustration of causal self-attention: token embeddings and Q, K, V projections, a masked attention matrix, weighted values, and a toy next-token distribution.](assets/attention.gif)](assets/attention.gif)
-
-*Illustrative synthetic data, not output from a trained model. The arrows and matrix use the same causal attention weights. [View the static diagram](assets/attention-static.png) · [How the data is made](CUSTOMIZATION.md#the-attention-example).*
-
-### Areas of interest
-
-Natural language processing · Transformer architectures · Attention mechanisms · Efficient language models
+**Currently exploring** · Natural language processing · Transformer architectures · Attention mechanisms · Efficient language models
 
 ### Featured project
 
 - **[Messages for Iran](https://github.com/Shahbodshs/Messages-For-Iran-Remove-Spam-Messages)** — An Android SMS app exploring on-device Persian spam filtering.
 
-### Get in touch
+### Let's connect
 
-[Email Shahbod](mailto:Shahbods26@gmail.com) · [GitHub](https://github.com/Shahbodshs)
-
----
-<sub>Built with curiosity about language, context, and the systems behind them.</sub>
+[Email me](mailto:Shahbods26@gmail.com) · [GitHub](https://github.com/Shahbodshs)
