@@ -19,9 +19,9 @@ for i,row in enumerate(A):
     for d in range(len(V[0])):
         assert abs(data['output'][i][d]-sum(row[j]*V[j][d] for j in range(n)))<1e-12
 assert abs(sum(x[1] for x in data['generation']['candidates'])-1)<1e-12
-before=data_path.read_bytes()
+before=data_path.read_text(encoding='utf-8')
 subprocess.run([sys.executable,str(ROOT/'scripts/generate_data.py')],check=True)
-assert data_path.read_bytes()==before, 'Synthetic fixture generation changed'
+assert data_path.read_text(encoding='utf-8')==before, 'Synthetic fixture generation changed'
 ET.parse(ROOT/'assets/hero.svg')
 readme=(ROOT/'README.md').read_text(encoding='utf-8')
 for target in re.findall(r'\]\(([^)]+)\)',readme):
@@ -29,12 +29,12 @@ for target in re.findall(r'\]\(([^)]+)\)',readme):
         path=target.split('#')[0]
         assert (ROOT/path).exists(), f'Missing link: {target}'
 assert config['name'] in readme and config['email'] in readme
-generated_before={name:(ROOT/name).read_bytes() for name in ['README.md','assets/hero.svg']}
+generated_before={name:(ROOT/name).read_text(encoding='utf-8') for name in ['README.md','assets/hero.svg']}
 import importlib.util
 spec=importlib.util.spec_from_file_location('profile_generator',ROOT/'scripts/generate_assets.py')
 module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
 module.write_svg(); module.readme()
-assert all((ROOT/name).read_bytes()==contents for name,contents in generated_before.items()), 'README or hero is out of sync with config'
+assert all((ROOT/name).read_text(encoding='utf-8')==contents for name,contents in generated_before.items()), 'README or hero is out of sync with config'
 with Image.open(ROOT/'assets/attention.gif') as im:
     assert im.n_frames>=75 and im.info.get('loop')==0
     assert im.size==(1100,620)
