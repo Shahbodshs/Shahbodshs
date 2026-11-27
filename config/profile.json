@@ -1,0 +1,10 @@
+{
+  "name": "Shahbod",
+  "username": "Shahbodshs",
+  "role": "AI student focused on NLP",
+  "tagline": "Exploring how machines learn, attend, and generate.",
+  "email": "Shahbods26@gmail.com",
+  "interests": ["Natural language processing", "Transformer architectures", "Attention mechanisms", "Efficient language models"],
+  "projects": [{"name": "Messages for Iran", "url": "https://github.com/Shahbodshs/Messages-For-Iran-Remove-Spam-Messages", "description": "An Android SMS app exploring on-device Persian spam filtering."}],
+  "palette": {"background": "#080C18", "panel": "#101827", "cyan": "#6DE9FF", "violet": "#A78BFA", "muted": "#9AAFCB", "white": "#E8F0FF"}
+}

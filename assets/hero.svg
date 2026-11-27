@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-label="Shahbod, AI student focused on NLP">
+<defs><linearGradient id="g"><stop stop-color="#6DE9FF"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<rect width="1100" height="300" rx="20" fill="#080C18"/><path d="M0 244 H1100 M0 72 H1100 M790 0 V300 M880 0 V300 M970 0 V300" stroke="#1a273d" fill="none"/>
+<text x="48" y="60" fill="#6DE9FF" font-family="monospace" font-size="14" letter-spacing="2">BEYOND THE TOKEN</text>
+<text x="48" y="143" fill="#E8F0FF" font-family="Arial,sans-serif" font-size="68" font-weight="700">Shahbod</text>
+<text x="50" y="184" fill="#A78BFA" font-family="monospace" font-size="20">AI student focused on NLP</text>
+<text x="50" y="224" fill="#9AAFCB" font-family="Arial,sans-serif" font-size="18">Exploring how machines learn, attend, and generate.</text>
+<g fill="none" stroke="url(#g)" stroke-width="2" opacity=".7"><path d="M750 212 C840 212 835 70 938 70"/><path d="M750 212 C840 212 860 155 1010 155"/><path d="M750 150 C850 150 855 70 938 70"/><path d="M750 150 C850 150 860 155 1010 155"/><path d="M750 88 C840 88 860 70 938 70"/></g>
+<g fill="#6DE9FF"><circle cx="750" cy="88" r="5"/><circle cx="750" cy="150" r="5"/><circle cx="750" cy="212" r="5"/><circle cx="938" cy="70" r="5"/><circle cx="1010" cy="155" r="5"/></g>
+</svg>
